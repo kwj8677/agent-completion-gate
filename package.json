@@ -1,0 +1,20 @@
+{
+  "name": "agent-completion-gate",
+  "version": "1.0.0",
+  "description": "Intercept agent stops with revision-bound Node test results and artifact readback.",
+  "license": "MIT",
+  "keywords": ["agents", "verification", "node-test", "evidence", "cli", "ci"],
+  "engines": { "node": ">=22" },
+  "type": "module",
+  "types": "./index.d.ts",
+  "exports": { ".": { "types": "./index.d.ts", "import": "./index.js" } },
+  "bin": { "agent-completion-gate": "./bin/gate.js" },
+  "files": [
+    "bin", "lib", "index.js", "index.d.ts",
+    "README.ko.md", "SECURITY.md", "CHANGELOG.md",
+    ".github", "examples", "test"
+  ],
+  "scripts": { "test": "node --test", "demo": "node examples/demo.mjs" },
+  "dependencies": {},
+  "devDependencies": {}
+}
